@@ -32,12 +32,12 @@
 
 ## 依赖
 
-- BepInEx 6.0.0-be.793（Unity IL2CPP win-x64），已随游戏目录安装。
+- [BepInEx](https://github.com/bepinex/bepinex) 6.0.0-be.793（Unity IL2CPP win-x64），需自行安装至游戏根目录。
 
-## 已安装位置
+<!-- ## 已安装位置
 
 - 插件：`BepInEx\plugins\FishFinderBait\FishFinderBait.dll`
-- 源码：`_moddev\FishFinderBait\`
+- 源码：`_moddev\FishFinderBait\` -->
 
 ## 使用
 
