@@ -82,6 +82,10 @@
       <HintPath>$(BepInExInterop)\Unity.TextMeshPro.dll</HintPath>
       <Private>false</Private>
     </Reference>
+    <Reference Include="Unity.InputSystem">
+      <HintPath>$(BepInExInterop)\Unity.InputSystem.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
     <Reference Include="Sirenix.Serialization">
       <HintPath>$(BepInExInterop)\Sirenix.Serialization.dll</HintPath>
       <Private>false</Private>
